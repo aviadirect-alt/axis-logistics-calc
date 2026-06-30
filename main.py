@@ -23,7 +23,7 @@ from telegram.ext import (
 #  НАСТРОЙКИ И ТАРИФЫ
 # ════════════════════════════════════════════════════════════════════
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "ВСТАВЬТЕ_ТОКЕН_СЮДА")
-MANAGER_USERNAME = os.environ.get("MANAGER_USERNAME", "AlexCargoDubai")  # без @
+MANAGER_USERNAME = os.environ.get("AlexCargoDubai", "AlexCargoDubai")  # без @
 MANAGER_PHONE    = os.environ.get("MANAGER_PHONE", "+971 52 320 7581")
 
 WAREHOUSE_FEE = 25        # складская обработка, USD
